@@ -1,6 +1,6 @@
-# AI Guitar Teacher
+# Guitar Teacher
 
-AI Guitar Teacher is organized as a multi-application workspace with a desktop client, web client, backend API, and reusable Python packages.
+Guitar Teacher is organized as a multi-application workspace with a desktop client, web client, backend API, and reusable Python packages.
 
 ## Repository layout
 
@@ -12,4 +12,17 @@ AI Guitar Teacher is organized as a multi-application workspace with a desktop c
 - `tests` — shared unit, integration, and fixture directories
 - `docs` — architecture, data dictionary, and development roadmap
 
-The repository currently provides the project scaffold; feature implementations and dependencies have not yet been added.
+The repository currently provides the project scaffold; feature implementations have not yet been added.
+
+## Python environment
+
+The Python application targets Python 3.12. With `uv` installed, run these commands from the repository root in PowerShell:
+
+```powershell
+uv python install 3.12
+$env:UV_PROJECT_ENVIRONMENT = "guitar"
+uv sync --python 3.12
+.\guitar\Scripts\Activate.ps1
+```
+
+Python dependencies are declared in `pyproject.toml` and pinned in `uv.lock`. Web dependencies are declared separately in `apps/web/package.json`.

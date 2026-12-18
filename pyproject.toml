@@ -3,8 +3,21 @@ name = "guitar-teacher"
 version = "0.1.0"
 description = "guitar teaching application."
 readme = "README.md"
-requires-python = ">=3.10"
-dependencies = []
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "fastapi",
+    "librosa",
+    "mediapipe>=0.10.21,<0.10.22",
+    "numpy",
+    "opencv-contrib-python>=4.10,<5",
+    "psycopg[binary]",
+    "pyside6",
+    "pytest",
+    "scipy",
+    "sounddevice",
+    "sqlalchemy",
+    "torch",
+]
 
 [tool.uv]
 package = false
