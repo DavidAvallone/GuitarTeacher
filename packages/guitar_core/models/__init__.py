@@ -1,0 +1,1 @@
+"""Shared guitar-domain models."""

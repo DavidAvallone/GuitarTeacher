@@ -1,0 +1,1 @@
+"""Fretboard detection and localization."""
