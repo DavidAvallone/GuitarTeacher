@@ -1,7 +1,7 @@
 [project]
 name = "guitar-teacher"
 version = "0.1.0"
-description = "AI-assisted guitar teaching application."
+description = "guitar teaching application."
 readme = "README.md"
 requires-python = ">=3.10"
 dependencies = []
